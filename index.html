@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Time Management App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>⏱ Time Manager</h1>
+    <p>Track tasks. Focus better. Use your time wisely.</p>
+  </header>
+
+  <main>
+    <section class="add-task">
+      <input id="taskInput" type="text" placeholder="Enter a task..." />
+      <button id="addTaskBtn">Add</button>
+    </section>
+
+    <section class="tasks">
+      <ul id="taskList"></ul>
+    </section>
+
+    <section class="stats">
+      <h2>📊 Today Stats</h2>
+      <p>Total time tracked: <span id="totalTime">0m 0s</span></p>
+    </section>
+
+    <section class="pomodoro">
+      <h2>🍅 Pomodoro Timer</h2>
+      <p id="pomodoroTime">25:00</p>
+      <button id="pomodoroBtn">Start</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with using JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
